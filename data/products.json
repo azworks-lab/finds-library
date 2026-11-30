@@ -1,7 +1,91 @@
 {
   "version": "2.0",
-  "updated": "2026-11-22",
+  "updated": "2026-11-30",
   "products": [
+    {
+      "id": "tagu-powerflame-2-e621eu",
+      "name": "TAGU PowerFlame 2",
+      "brand": "TAGU",
+      "sku": "E621EU",
+      "price": 549,
+      "productUrl": "https://tagu.eu/products/powerflame-2",
+      "note": "Шум декоративного режима и качество декора требуют проверки. Цена ориентировочная.",
+      "category": "Мебель и интерьер",
+      "subcategory": "Электрокамины",
+      "status": "Кандидат",
+      "specs": "71 × 63,3 × 14,3 см; LED, 1400 Вт, Tuya Smart",
+      "tags": [
+        "электрокамин",
+        "электрический очаг"
+      ],
+      "addedAt": "2026-11-30",
+      "related": [],
+      "details": [
+        {
+          "label": "Габариты (Ш × В × Г)",
+          "value": "71 × 63,3 × 14,3 см"
+        },
+        {
+          "label": "Монтажный проём",
+          "value": "58,4 × 49,5 см"
+        },
+        {
+          "label": "Обогрев",
+          "value": "1400 Вт"
+        },
+        {
+          "label": "Эффект пламени",
+          "value": "LED, 8 Вт"
+        },
+        {
+          "label": "Управление",
+          "value": "RF-пульт, Tuya Smart"
+        }
+      ],
+      "photo": "https://tagu.eu/cdn/shop/files/E621EU-room-angle-web_800x.jpg?v=1733145381",
+      "preview": "Открытый LED-очаг с подсвеченными поленьями и Wi-Fi",
+      "manufacturerUrl": "https://tagu.eu/products/powerflame-2"
+    },
+    {
+      "id": "dimplex-revillusion-25-rlg25",
+      "name": "Dimplex Revillusion 25",
+      "brand": "Dimplex",
+      "sku": "RLG25",
+      "price": 395,
+      "productUrl": "https://dimplex.lv/brivi-stavosie-elektrokamini/dimplex-elektrokamins-revillusion-25-iebuvejamajs-elektrokamins/",
+      "note": "Проверить отражения при дневном свете и региональную версию питания. Цена ориентировочная.",
+      "category": "Мебель и интерьер",
+      "subcategory": "Электрокамины",
+      "status": "Кандидат",
+      "specs": "65 × 48,2 × 32,9 см; Revillusion, Realogs, MiragePanel",
+      "tags": [
+        "электрокамин",
+        "электрический очаг"
+      ],
+      "addedAt": "2026-11-30",
+      "related": [],
+      "details": [
+        {
+          "label": "Габариты (Ш × В × Г)",
+          "value": "65 × 48,2 × 32,9 см"
+        },
+        {
+          "label": "Эффект пламени",
+          "value": "Revillusion, MiragePanel"
+        },
+        {
+          "label": "Декор",
+          "value": "Realogs"
+        },
+        {
+          "label": "Управление",
+          "value": "Пульт ДУ"
+        }
+      ],
+      "photo": "https://dantexgroup.ru/upload/iblock/fb7/revillusion_25_3d_2.jpg",
+      "preview": "Декоративные поленья с полупрозрачным экраном MiragePanel",
+      "manufacturerUrl": "https://www.dimplex.com/en-us/fireplace-inserts/revillusion-25in-plug-in-electric-log-set"
+    },
     {
       "id": "msi-pro-mp242pmg",
       "name": "MSI PRO MP242PMG — монитор 23,8″",

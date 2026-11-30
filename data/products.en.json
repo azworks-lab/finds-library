@@ -1277,6 +1277,58 @@
           "value": "Matter over Wi-Fi"
         }
       ]
+    },
+    "tagu-powerflame-2-e621eu": {
+      "name": "TAGU PowerFlame 2",
+      "preview": "Open LED firebox with glowing logs and Wi-Fi",
+      "specs": "71 × 63.3 × 14.3 cm; LED, 1400 W, Tuya Smart",
+      "note": "Decorative-mode noise and finish quality need checking. Indicative price.",
+      "details": [
+        {
+          "label": "Dimensions (W × H × D)",
+          "value": "71 × 63.3 × 14.3 cm"
+        },
+        {
+          "label": "Installation opening",
+          "value": "58.4 × 49.5 cm"
+        },
+        {
+          "label": "Heating",
+          "value": "1400 W"
+        },
+        {
+          "label": "Flame effect",
+          "value": "LED, 8 W"
+        },
+        {
+          "label": "Controls",
+          "value": "RF remote, Tuya Smart"
+        }
+      ]
+    },
+    "dimplex-revillusion-25-rlg25": {
+      "name": "Dimplex Revillusion 25",
+      "preview": "Electric log set with translucent MiragePanel",
+      "specs": "65 × 48.2 × 32.9 cm; Revillusion, Realogs, MiragePanel",
+      "note": "Check daylight reflections and regional voltage version. Indicative price.",
+      "details": [
+        {
+          "label": "Dimensions (W × H × D)",
+          "value": "65 × 48.2 × 32.9 cm"
+        },
+        {
+          "label": "Flame effect",
+          "value": "Revillusion, MiragePanel"
+        },
+        {
+          "label": "Fuel bed",
+          "value": "Realogs"
+        },
+        {
+          "label": "Controls",
+          "value": "Remote control"
+        }
+      ]
     }
   }
 }
