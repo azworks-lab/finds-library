@@ -653,7 +653,8 @@
       "related": [
         "visional-hb17",
         "meanwell-lpv10024",
-        "tuya-led-controller"
+        "tuya-led-controller",
+        "shelly-plus-rgbw-pm"
       ],
       "photo": "images/btf-fcob.jpg"
     },
@@ -1163,7 +1164,8 @@
       "related": [
         "btf-fcob",
         "visional-hb17",
-        "tuya-led-controller"
+        "tuya-led-controller",
+        "shelly-plus-rgbw-pm"
       ],
       "sourceNote": "По примечанию 11 документации производителя LPV-100 не предназначен для применения в LED-светильниках в ЕС и Китае; для таких применений рекомендуются другие серии. Перед монтажом проверить назначение изделия и нормативную применимость.",
       "manufacturerUrl": "https://www.mean-well.ru/uploads/files/datasheets/LPV-100-24.pdf",
