@@ -1,7 +1,63 @@
 {
   "version": "2.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-14",
   "products": [
+    {
+      "id": "shelly-plus-rgbw-pm",
+      "name": "Shelly Plus RGBW PM",
+      "brand": "Shelly",
+      "sku": "SNDC-0D4P10WW",
+      "price": 30.45,
+      "productUrl": "https://www.lemona.lv/shelly-plus-rgbw-pm-vadibas-bloks-gateway-bluetooth-wi-fi.html",
+      "manufacturerUrl": "https://kb.shelly.cloud/knowledge-base/shelly-plus-rgbw-pm",
+      "category": "Электрика и освещение",
+      "subcategory": "Умный дом",
+      "status": "Выбрано",
+      "addedAt": "2026-12-14",
+      "preview": "Wi-Fi диммер для одноцветных и RGBW-лент",
+      "specs": "Контроллер LED-лент с измерением мощности. В режиме Light можно независимо регулировать яркость четырёх одноцветных лент.",
+      "note": "Для подсветки спальни выбрана замена Tuya S100-NO-W1. Плавность включения и выключения предстоит проверить.",
+      "tags": [
+        "Shelly",
+        "LED",
+        "диммер",
+        "спальня",
+        "Wi-Fi",
+        "RGBW",
+        "ШИМ"
+      ],
+      "details": [
+        {
+          "label": "Питание",
+          "value": "12 или 24 В DC"
+        },
+        {
+          "label": "Выходы",
+          "value": "4 канала, до 4 А на канал и до 10 А суммарно"
+        },
+        {
+          "label": "Частота ШИМ",
+          "value": "833 Гц"
+        },
+        {
+          "label": "Режимы",
+          "value": "Light, RGB, RGBW"
+        },
+        {
+          "label": "Связь",
+          "value": "Wi-Fi 2,4 ГГц, Bluetooth"
+        },
+        {
+          "label": "Размеры (В × Ш × Г)",
+          "value": "42 × 37 × 12 мм"
+        }
+      ],
+      "related": [
+        "btf-fcob",
+        "meanwell-lpv10024"
+      ],
+      "photo": "https://kb.shelly.cloud/__attachments/a_dbb56acf481a8e3766dc3e85823b489e40bc5f6ee6902f5ece2653480d75c730/Plus%20RGBW%20PM.jpg?cb=2289e1fd0172e55a162bf450c9232668"
+    },
     {
       "id": "tagu-powerflame-2-e621eu",
       "name": "TAGU PowerFlame 2",
