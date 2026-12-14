@@ -1329,6 +1329,38 @@
           "value": "Remote control"
         }
       ]
+    },
+    "shelly-plus-rgbw-pm": {
+      "name": "Shelly Plus RGBW PM",
+      "preview": "Wi-Fi dimmer for single-colour and RGBW strips",
+      "specs": "LED strip controller with power metering. Light mode controls up to four single-colour strips independently.",
+      "note": "Selected to replace the Tuya S100-NO-W1 in the bedroom. Smooth fade-in and fade-out still need testing.",
+      "details": [
+        {
+          "label": "Supply",
+          "value": "12 or 24 V DC"
+        },
+        {
+          "label": "Outputs",
+          "value": "4 channels, up to 4 A per channel and 10 A total"
+        },
+        {
+          "label": "PWM frequency",
+          "value": "833 Hz"
+        },
+        {
+          "label": "Profiles",
+          "value": "Light, RGB, RGBW"
+        },
+        {
+          "label": "Connectivity",
+          "value": "2.4 GHz Wi-Fi, Bluetooth"
+        },
+        {
+          "label": "Size (H × W × D)",
+          "value": "42 × 37 × 12 mm"
+        }
+      ]
     }
   }
 }
